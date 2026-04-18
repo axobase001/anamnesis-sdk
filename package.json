@@ -1,0 +1,20 @@
+{
+  "name": "anamnesis-sdk-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Anamnesis Protocol v2 reference SDK (Layer A Anchor program + Layer B TypeScript SDK + attack tests)",
+  "workspaces": [
+    "sdk-ts",
+    "sdk-attack-tests"
+  ],
+  "scripts": {
+    "build": "npm -ws run build",
+    "test": "npm -w sdk-ts test && npm -w sdk-attack-tests test",
+    "test:attack": "npm -w sdk-attack-tests test",
+    "lint": "npm -ws run lint"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
