@@ -7,7 +7,7 @@ Day-by-day check-in for the Anamnesis Protocol v2 Phase 1 Engineering Sprint. Te
 ## Day 1 · 2026-04-19
 
 ### Starting context
-- Three-repo scaffold under `C:\Users\PC\Desktop\_Projects\Anamnesis_v2\` (sibling of `_Projects/Skuld/`).
+- Three-repo scaffold under `./_Projects\Anamnesis_v2\` (sibling of `_Projects/Skuld/`).
 - Toolchain: Node 24.13.1, npm 11.8, git 2.53, gh 2.88. **Rust/cargo/solana/anchor not installed** — Day 1 was TypeScript-only.
 - Skuld Brain source read at `_Projects/Skuld/mimir/brain/belief_graph_interface.py` + `dtypes.py` for schema reverse-engineering.
 - LLM backend switched from Claude API to DeepSeek V3.2 reasoning per 卓冉 2026-04-19 (SPEC_ISSUES #1).
